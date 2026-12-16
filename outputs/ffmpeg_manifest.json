@@ -1,0 +1,37 @@
+{
+  "tool": "ffmpeg (user-installed; not bundled)",
+  "video_input": "visionguard_demo_en.mp4",
+  "segment_audio": [
+    "audio/segment_001.wav",
+    "audio/segment_002.wav",
+    "audio/segment_003.wav",
+    "audio/segment_004.wav",
+    "audio/segment_005.wav",
+    "audio/segment_006.wav",
+    "audio/segment_007.wav",
+    "audio/segment_008.wav",
+    "audio/segment_009.wav",
+    "audio/segment_010.wav",
+    "audio/segment_011.wav",
+    "audio/segment_012.wav"
+  ],
+  "commands": [
+    {
+      "step": "place_segment_audio_on_timeline",
+      "command": "ffmpeg -y -i audio/segment_001.wav -i audio/segment_002.wav -i audio/segment_003.wav -i audio/segment_004.wav -i audio/segment_005.wav -i audio/segment_006.wav -i audio/segment_007.wav -i audio/segment_008.wav -i audio/segment_009.wav -i audio/segment_010.wav -i audio/segment_011.wav -i audio/segment_012.wav -filter_complex \"[0:a]adelay=500|500[a0];[1:a]adelay=5650|5650[a1];[2:a]adelay=10100|10100[a2];[3:a]adelay=15050|15050[a3];[4:a]adelay=19700|19700[a4];[5:a]adelay=23750|23750[a5];[6:a]adelay=28600|28600[a6];[7:a]adelay=33450|33450[a7];[8:a]adelay=38500|38500[a8];[9:a]adelay=42750|42750[a9];[10:a]adelay=47600|47600[a10];[11:a]adelay=52550|52550[a11];[a0][a1][a2][a3][a4][a5][a6][a7][a8][a9][a10][a11]amix=inputs=12:normalize=0[dubbed]\" -map \"[dubbed]\" dubbed_audio.wav"
+    },
+    {
+      "step": "mux_dubbed_audio_with_video",
+      "command": "ffmpeg -y -i visionguard_demo_en.mp4 -i dubbed_audio.wav -map 0:v -map 1:a -c:v copy -c:a aac -shortest dubbed_output.mp4"
+    },
+    {
+      "step": "optional_burn_target_subtitles",
+      "command": "ffmpeg -y -i dubbed_output.mp4 -vf \"subtitles=target_subtitles.srt\" -c:a copy dubbed_output_subtitled.mp4"
+    }
+  ],
+  "notes": [
+    "Segment WAVs come from your TTS engine rendering the SSML files.",
+    "adelay places each line at its original slot start; amix sums them.",
+    "Check loudness (e.g. loudnorm) on the render machine before publish."
+  ]
+}

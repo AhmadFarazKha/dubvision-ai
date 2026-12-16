@@ -1,0 +1,15 @@
+{
+  "segments": 12,
+  "fit": 8,
+  "tight": 1,
+  "overflow": 2,
+  "underflow": 1,
+  "fit_percent": 66.7,
+  "mean_expansion_ratio": 0.9713,
+  "max_expansion_ratio": 1.5154,
+  "glossary_violations": 1,
+  "jobs_emitted": 36,
+  "ssml_files": 12,
+  "readiness": "NOT READY",
+  "runtime_ms": 281.7
+}

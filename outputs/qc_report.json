@@ -1,0 +1,317 @@
+{
+  "job_id": "visionguard-demo-en-ur-001",
+  "title": "VisionGuard product demo (English to Urdu)",
+  "source_language": "en",
+  "target_language": "ur",
+  "summary": {
+    "segments": 12,
+    "fit": 8,
+    "tight": 1,
+    "overflow": 2,
+    "underflow": 1,
+    "fit_percent": 66.7,
+    "mean_expansion_ratio": 0.9713,
+    "max_expansion_ratio": 1.5154,
+    "glossary_violations": 1,
+    "worst_offenders": [
+      {
+        "index": 9,
+        "verdict": "OVERFLOW",
+        "expansion_ratio": 1.5154
+      },
+      {
+        "index": 5,
+        "verdict": "OVERFLOW",
+        "expansion_ratio": 1.3171
+      },
+      {
+        "index": 11,
+        "verdict": "TIGHT",
+        "expansion_ratio": 1.0631
+      }
+    ],
+    "readiness": "NOT READY",
+    "readiness_reason": "2 overflow segment(s) and 1 glossary violation(s) must be fixed first.",
+    "jobs_emitted": 36,
+    "ssml_files": 12
+  },
+  "segments": [
+    {
+      "index": 1,
+      "speaker": "NARRATOR",
+      "start_seconds": 0.5,
+      "end_seconds": 5.4,
+      "slot_seconds": 4.9,
+      "source_text": "Welcome to VisionGuard, the camera that watches your shop floor.",
+      "target_text": "ویژن گارڈ میں خوش آمدید، یہ کیمرہ آپ کی دکان پر نظر رکھتا ہے۔",
+      "source_estimated_seconds": 3.69,
+      "target_estimated_seconds": 4.757,
+      "expansion_ratio": 0.9707,
+      "verdict": "FIT",
+      "prosody_rate_percent": 97,
+      "target_chars": 46,
+      "target_words": 14,
+      "suggestions": [],
+      "glossary_violations": []
+    },
+    {
+      "index": 2,
+      "speaker": "NARRATOR",
+      "start_seconds": 5.65,
+      "end_seconds": 9.85,
+      "slot_seconds": 4.2,
+      "source_text": "It detects empty shelves in real time, even offline.",
+      "target_text": "یہ خالی شیلفوں کا فوری پتہ لگاتا ہے، آف لائن بھی۔",
+      "source_estimated_seconds": 3.131,
+      "target_estimated_seconds": 3.772,
+      "expansion_ratio": 0.898,
+      "verdict": "FIT",
+      "prosody_rate_percent": 90,
+      "target_chars": 37,
+      "target_words": 11,
+      "suggestions": [],
+      "glossary_violations": [
+        {
+          "segment_index": 2,
+          "kind": "missing_required_term",
+          "source_term": "real time",
+          "required_target_term": "ریئل ٹائم",
+          "note": "Approved term; sample segment 2 deliberately violates this so QC flags it"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "speaker": "NARRATOR",
+      "start_seconds": 10.1,
+      "end_seconds": 14.8,
+      "slot_seconds": 4.7,
+      "source_text": "When stock runs low, your team gets a clear alert.",
+      "target_text": "جب اسٹاک کم ہو جائے تو آپ کی ٹیم کو واضح الرٹ ملتا ہے۔",
+      "source_estimated_seconds": 3.223,
+      "target_estimated_seconds": 4.517,
+      "expansion_ratio": 0.961,
+      "verdict": "FIT",
+      "prosody_rate_percent": 96,
+      "target_chars": 40,
+      "target_words": 14,
+      "suggestions": [],
+      "glossary_violations": []
+    },
+    {
+      "index": 4,
+      "speaker": "NARRATOR",
+      "start_seconds": 15.05,
+      "end_seconds": 19.45,
+      "slot_seconds": 4.4,
+      "source_text": "No cloud upload is needed for everyday checks.",
+      "target_text": "روزمرہ جانچ کے لیے کلاؤڈ ضروری نہیں۔",
+      "source_estimated_seconds": 2.805,
+      "target_estimated_seconds": 2.618,
+      "expansion_ratio": 0.5951,
+      "verdict": "UNDERFLOW",
+      "prosody_rate_percent": 90,
+      "target_chars": 29,
+      "target_words": 7,
+      "suggestions": [],
+      "glossary_violations": []
+    },
+    {
+      "index": 5,
+      "speaker": "NARRATOR",
+      "start_seconds": 19.7,
+      "end_seconds": 23.5,
+      "slot_seconds": 3.8,
+      "source_text": "Setup takes less than ten minutes.",
+      "target_text": "تنصیب 10 منٹ سے کم میں ہو جاتی ہے اور ماہر کی ضرورت نہیں پڑتی۔",
+      "source_estimated_seconds": 2.087,
+      "target_estimated_seconds": 5.005,
+      "expansion_ratio": 1.3171,
+      "verdict": "OVERFLOW",
+      "prosody_rate_percent": 110,
+      "target_chars": 47,
+      "target_words": 15,
+      "suggestions": [
+        {
+          "kind": "number_spoken_form",
+          "detail": "Digit token(s) 10 will be spoken in full by TTS and usually take longer than they look; confirm the shortest natural spoken form before recording."
+        },
+        {
+          "kind": "shorten_target",
+          "detail": "Target budget for this 3.80s slot is about 47 chars / 9 words; current line is 47 chars / 15 words, so cut roughly 0 chars / 6 words without changing meaning."
+        },
+        {
+          "kind": "split_segment",
+          "detail": "Split at a clause boundary; needs a visual cut or a longer slot because the two halves still exceed the original slot.",
+          "proposed_text": "تنصیب 10 منٹ سے کم میں ہو || جاتی ہے اور ماہر کی ضرورت نہیں پڑتی۔",
+          "part_a": {
+            "text": "تنصیب 10 منٹ سے کم میں ہو",
+            "start_seconds": 19.7,
+            "end_seconds": 21.384,
+            "estimated_seconds": 2.218
+          },
+          "part_b": {
+            "text": "جاتی ہے اور ماہر کی ضرورت نہیں پڑتی۔",
+            "start_seconds": 21.384,
+            "end_seconds": 23.5,
+            "estimated_seconds": 2.787
+          }
+        }
+      ],
+      "glossary_violations": []
+    },
+    {
+      "index": 6,
+      "speaker": "MANAGER",
+      "start_seconds": 23.75,
+      "end_seconds": 28.35,
+      "slot_seconds": 4.6,
+      "source_text": "Managers see hourly counts on a simple dashboard.",
+      "target_text": "مینجرز سادہ ڈیش بورڈ پر فی گھنٹہ گنتی دیکھ سکتے ہیں۔",
+      "source_estimated_seconds": 2.905,
+      "target_estimated_seconds": 3.932,
+      "expansion_ratio": 0.8547,
+      "verdict": "FIT",
+      "prosody_rate_percent": 90,
+      "target_chars": 41,
+      "target_words": 11,
+      "suggestions": [],
+      "glossary_violations": []
+    },
+    {
+      "index": 7,
+      "speaker": "NARRATOR",
+      "start_seconds": 28.6,
+      "end_seconds": 33.2,
+      "slot_seconds": 4.6,
+      "source_text": "The system works in low light and busy aisles.",
+      "target_text": "یہ نظام کم روشنی اور مصروف راستوں میں بھی کام کرتا ہے۔",
+      "source_estimated_seconds": 2.964,
+      "target_estimated_seconds": 4.18,
+      "expansion_ratio": 0.9087,
+      "verdict": "FIT",
+      "prosody_rate_percent": 91,
+      "target_chars": 42,
+      "target_words": 12,
+      "suggestions": [],
+      "glossary_violations": []
+    },
+    {
+      "index": 8,
+      "speaker": "NARRATOR",
+      "start_seconds": 33.45,
+      "end_seconds": 38.25,
+      "slot_seconds": 4.8,
+      "source_text": "Every alert includes a photo, time, and shelf location.",
+      "target_text": "ہر الرٹ میں تصویر، وقت اور شیلف کی جگہ شامل ہوتی ہے۔",
+      "source_estimated_seconds": 3.197,
+      "target_estimated_seconds": 4.06,
+      "expansion_ratio": 0.8458,
+      "verdict": "FIT",
+      "prosody_rate_percent": 90,
+      "target_chars": 39,
+      "target_words": 12,
+      "suggestions": [],
+      "glossary_violations": []
+    },
+    {
+      "index": 9,
+      "speaker": "NARRATOR",
+      "start_seconds": 38.5,
+      "end_seconds": 42.5,
+      "slot_seconds": 4.0,
+      "source_text": "Privacy stays on site, always.",
+      "target_text": "دراصل رازداری آپ کی جگہ پر محفوظ رہتی ہے اور ویڈیو اجازت کے بغیر باہر نہیں جاتی۔",
+      "source_estimated_seconds": 1.762,
+      "target_estimated_seconds": 6.062,
+      "expansion_ratio": 1.5154,
+      "verdict": "OVERFLOW",
+      "prosody_rate_percent": 110,
+      "target_chars": 63,
+      "target_words": 17,
+      "suggestions": [
+        {
+          "kind": "drop_filler",
+          "detail": "Remove filler(s) دراصل; estimated ratio improves from 1.52 to 1.41.",
+          "proposed_text": "رازداری آپ کی جگہ پر محفوظ رہتی ہے اور ویڈیو اجازت کے بغیر باہر نہیں جاتی۔"
+        },
+        {
+          "kind": "shorten_target",
+          "detail": "Target budget for this 4.00s slot is about 50 chars / 9 words; current line is 63 chars / 17 words, so cut roughly 13 chars / 8 words without changing meaning."
+        },
+        {
+          "kind": "split_segment",
+          "detail": "Split at a clause boundary; needs a visual cut or a longer slot because the two halves still exceed the original slot.",
+          "proposed_text": "دراصل رازداری آپ کی جگہ پر محفوظ رہتی || ہے اور ویڈیو اجازت کے بغیر باہر نہیں جاتی۔",
+          "part_a": {
+            "text": "دراصل رازداری آپ کی جگہ پر محفوظ رہتی",
+            "start_seconds": 38.5,
+            "end_seconds": 40.392,
+            "estimated_seconds": 2.867
+          },
+          "part_b": {
+            "text": "ہے اور ویڈیو اجازت کے بغیر باہر نہیں جاتی۔",
+            "start_seconds": 40.392,
+            "end_seconds": 42.5,
+            "estimated_seconds": 3.195
+          }
+        }
+      ],
+      "glossary_violations": []
+    },
+    {
+      "index": 10,
+      "speaker": "MANAGER",
+      "start_seconds": 42.75,
+      "end_seconds": 47.35,
+      "slot_seconds": 4.6,
+      "source_text": "You can export weekly reports for your supplier.",
+      "target_text": "آپ اپنے سپلائر کے لیے ہفتہ وار رپورٹس بھیج سکتے ہیں۔",
+      "source_estimated_seconds": 2.872,
+      "target_estimated_seconds": 3.932,
+      "expansion_ratio": 0.8547,
+      "verdict": "FIT",
+      "prosody_rate_percent": 90,
+      "target_chars": 41,
+      "target_words": 11,
+      "suggestions": [],
+      "glossary_violations": []
+    },
+    {
+      "index": 11,
+      "speaker": "NARRATOR",
+      "start_seconds": 47.6,
+      "end_seconds": 52.3,
+      "slot_seconds": 4.7,
+      "source_text": "VisionGuard helps small stores waste less and sell more.",
+      "target_text": "ویژن گارڈ چھوٹی دکانوں کو کم ضیاع اور زیادہ فروخت میں مدد دیتا ہے۔",
+      "source_estimated_seconds": 3.297,
+      "target_estimated_seconds": 4.997,
+      "expansion_ratio": 1.0631,
+      "verdict": "TIGHT",
+      "prosody_rate_percent": 106,
+      "target_chars": 52,
+      "target_words": 14,
+      "suggestions": [],
+      "glossary_violations": []
+    },
+    {
+      "index": 12,
+      "speaker": "NARRATOR",
+      "start_seconds": 52.55,
+      "end_seconds": 57.35,
+      "slot_seconds": 4.8,
+      "source_text": "Book a live demo today and see it in your store.",
+      "target_text": "آج ہی لائیو ڈیمو بک کریں اور اسے اپنی دکان میں دیکھیں۔",
+      "source_estimated_seconds": 3.349,
+      "target_estimated_seconds": 4.18,
+      "expansion_ratio": 0.8708,
+      "verdict": "FIT",
+      "prosody_rate_percent": 90,
+      "target_chars": 42,
+      "target_words": 12,
+      "suggestions": [],
+      "glossary_violations": []
+    }
+  ]
+}
