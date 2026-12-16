@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="ur-PK">
+  <!-- segment 2 speaker=NARRATOR slot=4.20s verdict=FIT -->
+  <voice name="ur-PK-dubvision-narrator">
+    <prosody rate="90%">یہ خالی شیلفوں کا فوری پتہ لگاتا ہے، آف لائن بھی۔</prosody>
+  </voice>
+</speak>

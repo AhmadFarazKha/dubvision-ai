@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="ur-PK">
+  <!-- segment 5 speaker=NARRATOR slot=3.80s verdict=OVERFLOW -->
+  <voice name="ur-PK-dubvision-narrator">
+    <prosody rate="110%">تنصیب 10 منٹ سے کم میں ہو جاتی ہے اور ماہر کی ضرورت نہیں پڑتی۔</prosody>
+  </voice>
+</speak>

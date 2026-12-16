@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="ur-PK">
+  <!-- segment 3 speaker=NARRATOR slot=4.70s verdict=FIT -->
+  <voice name="ur-PK-dubvision-narrator">
+    <prosody rate="96%">جب اسٹاک کم ہو جائے تو آپ کی ٹیم کو واضح الرٹ ملتا ہے۔</prosody>
+  </voice>
+</speak>

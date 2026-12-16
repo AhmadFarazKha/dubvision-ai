@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="ur-PK">
+  <!-- segment 1 speaker=NARRATOR slot=4.90s verdict=FIT -->
+  <voice name="ur-PK-dubvision-narrator">
+    <prosody rate="97%">ویژن گارڈ میں خوش آمدید، یہ کیمرہ آپ کی دکان پر نظر رکھتا ہے۔</prosody>
+  </voice>
+</speak>

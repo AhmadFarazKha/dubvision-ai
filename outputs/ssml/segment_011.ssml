@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="ur-PK">
+  <!-- segment 11 speaker=NARRATOR slot=4.70s verdict=TIGHT -->
+  <voice name="ur-PK-dubvision-narrator">
+    <prosody rate="106%">ویژن گارڈ چھوٹی دکانوں کو کم ضیاع اور زیادہ فروخت میں مدد دیتا ہے۔</prosody>
+  </voice>
+</speak>

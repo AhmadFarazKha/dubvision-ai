@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="ur-PK">
+  <!-- segment 10 speaker=MANAGER slot=4.60s verdict=FIT -->
+  <voice name="ur-PK-dubvision-narrator">
+    <prosody rate="90%">آپ اپنے سپلائر کے لیے ہفتہ وار رپورٹس بھیج سکتے ہیں۔</prosody>
+  </voice>
+</speak>

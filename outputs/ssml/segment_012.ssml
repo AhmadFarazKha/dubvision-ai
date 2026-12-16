@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="ur-PK">
+  <!-- segment 12 speaker=NARRATOR slot=4.80s verdict=FIT -->
+  <voice name="ur-PK-dubvision-narrator">
+    <prosody rate="90%">آج ہی لائیو ڈیمو بک کریں اور اسے اپنی دکان میں دیکھیں۔</prosody>
+  </voice>
+</speak>
