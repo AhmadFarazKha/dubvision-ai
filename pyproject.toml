@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dubvision-ai"
+version = "1.0.0"
+description = "English-Urdu video dubbing production/QC layer: isochrony fit scoring, glossary enforcement, SSML, lip-sync and ffmpeg manifests"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+keywords = ["dubbing", "speech", "urdu", "isochrony", "ssml", "lip-sync", "subtitles", "localization"]
+dependencies = []
+
+[project.optional-dependencies]
+demo = ["Pillow>=10.0"]
+
+[project.scripts]
+dubvision = "dubvision.cli:main"
+
+[tool.setuptools]
+packages = ["dubvision"]

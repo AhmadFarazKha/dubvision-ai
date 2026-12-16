@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+# Render-step media (TTS audio, lip-sync video) is produced on a GPU machine
+audio/
+lipsync/
+*.wav
+dubbed_output*.mp4

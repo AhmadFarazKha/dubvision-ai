@@ -1,0 +1,3 @@
+# DubVision core has zero runtime dependencies (Python 3.10+ standard library).
+# Pillow is only needed to regenerate the demo chart/CLI images:
+Pillow>=10.0
