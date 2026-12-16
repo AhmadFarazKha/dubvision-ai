@@ -1,0 +1,47 @@
+1
+00:00:00,500 --> 00:00:05,400
+[NARRATOR] Welcome to VisionGuard, the camera that watches your shop floor.
+
+2
+00:00:05,650 --> 00:00:09,850
+[NARRATOR] It detects empty shelves in real time, even offline.
+
+3
+00:00:10,100 --> 00:00:14,800
+[NARRATOR] When stock runs low, your team gets a clear alert.
+
+4
+00:00:15,050 --> 00:00:19,450
+[NARRATOR] No cloud upload is needed for everyday checks.
+
+5
+00:00:19,700 --> 00:00:23,500
+[NARRATOR] Setup takes less than ten minutes.
+
+6
+00:00:23,750 --> 00:00:28,350
+[MANAGER] Managers see hourly counts on a simple dashboard.
+
+7
+00:00:28,600 --> 00:00:33,200
+[NARRATOR] The system works in low light and busy aisles.
+
+8
+00:00:33,450 --> 00:00:38,250
+[NARRATOR] Every alert includes a photo, time, and shelf location.
+
+9
+00:00:38,500 --> 00:00:42,500
+[NARRATOR] Privacy stays on site, always.
+
+10
+00:00:42,750 --> 00:00:47,350
+[MANAGER] You can export weekly reports for your supplier.
+
+11
+00:00:47,600 --> 00:00:52,300
+[NARRATOR] VisionGuard helps small stores waste less and sell more.
+
+12
+00:00:52,550 --> 00:00:57,350
+[NARRATOR] Book a live demo today and see it in your store.

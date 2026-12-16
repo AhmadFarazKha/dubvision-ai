@@ -1,0 +1,92 @@
+{
+  "job_id": "visionguard-demo-en-ur-001",
+  "title": "VisionGuard product demo (English to Urdu)",
+  "source_language": "en",
+  "target_language": "ur",
+  "source_srt": "source_en.srt",
+  "video": {
+    "input": "visionguard_demo_en.mp4"
+  },
+  "voice": {
+    "name": "ur-PK-dubvision-narrator"
+  },
+  "lip_sync_backends": [
+    "wav2lip",
+    "musetalk",
+    "sadtalker"
+  ],
+  "glossary": [
+    {
+      "source": "VisionGuard",
+      "target": "ویژن گارڈ",
+      "note": "Product name, always transliterated this way"
+    },
+    {
+      "source": "offline",
+      "target": "آف لائن",
+      "note": "Keep the loanword spelling consistent"
+    },
+    {
+      "source": "real time",
+      "target": "ریئل ٹائم",
+      "note": "Approved term; sample segment 2 deliberately violates this so QC flags it"
+    },
+    {
+      "source": "dashboard",
+      "target": "ڈیش بورڈ",
+      "note": "Approved loanword"
+    }
+  ],
+  "forbidden_terms": [],
+  "translations": [
+    {
+      "index": 1,
+      "text": "ویژن گارڈ میں خوش آمدید، یہ کیمرہ آپ کی دکان پر نظر رکھتا ہے۔"
+    },
+    {
+      "index": 2,
+      "text": "یہ خالی شیلفوں کا فوری پتہ لگاتا ہے، آف لائن بھی۔"
+    },
+    {
+      "index": 3,
+      "text": "جب اسٹاک کم ہو جائے تو آپ کی ٹیم کو واضح الرٹ ملتا ہے۔"
+    },
+    {
+      "index": 4,
+      "text": "روزمرہ جانچ کے لیے کلاؤڈ ضروری نہیں۔"
+    },
+    {
+      "index": 5,
+      "text": "تنصیب 10 منٹ سے کم میں ہو جاتی ہے اور ماہر کی ضرورت نہیں پڑتی۔"
+    },
+    {
+      "index": 6,
+      "text": "مینجرز سادہ ڈیش بورڈ پر فی گھنٹہ گنتی دیکھ سکتے ہیں۔"
+    },
+    {
+      "index": 7,
+      "text": "یہ نظام کم روشنی اور مصروف راستوں میں بھی کام کرتا ہے۔"
+    },
+    {
+      "index": 8,
+      "text": "ہر الرٹ میں تصویر، وقت اور شیلف کی جگہ شامل ہوتی ہے۔"
+    },
+    {
+      "index": 9,
+      "text": "دراصل رازداری آپ کی جگہ پر محفوظ رہتی ہے اور ویڈیو اجازت کے بغیر باہر نہیں جاتی۔"
+    },
+    {
+      "index": 10,
+      "text": "آپ اپنے سپلائر کے لیے ہفتہ وار رپورٹس بھیج سکتے ہیں۔"
+    },
+    {
+      "index": 11,
+      "text": "ویژن گارڈ چھوٹی دکانوں کو کم ضیاع اور زیادہ فروخت میں مدد دیتا ہے۔"
+    },
+    {
+      "index": 12,
+      "text": "آج ہی لائیو ڈیمو بک کریں اور اسے اپنی دکان میں دیکھیں۔"
+    }
+  ],
+  "notes": "Original sample script written for DubVision. Segments 5 and 9 are deliberately over-long translations so the QC report demonstrates OVERFLOW handling."
+}
